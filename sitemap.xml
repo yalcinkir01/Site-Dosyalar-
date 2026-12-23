@@ -2,85 +2,49 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.yalcinkir.com/ana-sayfa-i-home</loc>
-    <lastmod>2025-10-11</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
   </url>
-
+  <url>
+    <loc>https://www.yalcinkir.com/t%C3%BCrk%C3%A7e/hakk%C4%B1mda</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
   <url>
     <loc>https://www.yalcinkir.com/t%C3%BCrk%C3%A7e/yal%C3%A7%C4%B1n-k%C4%B1r-%C5%9Fark%C4%B1lar%C4%B1</loc>
-    <lastmod>2025-10-11</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
   </url>
-
   <url>
     <loc>https://www.yalcinkir.com/t%C3%BCrk%C3%A7e/videolar</loc>
-    <lastmod>2025-10-11</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
   </url>
-
   <url>
     <loc>https://www.yalcinkir.com/t%C3%BCrk%C3%A7e/foto%C4%9Fraflar</loc>
-    <lastmod>2025-10-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>
-
+  <url>
+    <loc>https://www.yalcinkir.com/t%C3%BCrk%C3%A7e/bas%C4%B1nda-yal%C3%A7%C4%B1n-k%C4%B1r</loc>
+  </url>
   <url>
     <loc>https://www.yalcinkir.com/t%C3%BCrk%C3%A7e/hikayelerim</loc>
-    <lastmod>2025-10-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>
-
   <url>
     <loc>https://www.yalcinkir.com/t%C3%BCrk%C3%A7e/ileti%C5%9Fim</loc>
-    <lastmod>2025-10-11</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
   </url>
-
   <url>
     <loc>https://www.yalcinkir.com/english/about-me</loc>
-    <lastmod>2025-10-11</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-12-23</lastmod>
   </url>
-
   <url>
     <loc>https://www.yalcinkir.com/english/my-song</loc>
-    <lastmod>2025-10-11</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
   </url>
-
   <url>
     <loc>https://www.yalcinkir.com/english/my-videos</loc>
-    <lastmod>2025-10-11</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
   </url>
-
   <url>
     <loc>https://www.yalcinkir.com/english/photos</loc>
-    <lastmod>2025-10-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>
-
+  <url>
+    <loc>https://www.yalcinkir.com/english/press</loc>
+  </url>
   <url>
     <loc>https://www.yalcinkir.com/english/my-stories</loc>
-    <lastmod>2025-10-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>
-
   <url>
     <loc>https://www.yalcinkir.com/english/contact</loc>
-    <lastmod>2025-10-11</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
   </url>
 </urlset>
