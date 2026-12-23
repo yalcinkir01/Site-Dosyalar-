@@ -12,6 +12,7 @@
   </url>
   <url>
     <loc>https://www.yalcinkir.com/t%C3%BCrk%C3%A7e/videolar</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://www.yalcinkir.com/t%C3%BCrk%C3%A7e/foto%C4%9Fraflar</loc>
@@ -24,6 +25,7 @@
   </url>
   <url>
     <loc>https://www.yalcinkir.com/t%C3%BCrk%C3%A7e/ileti%C5%9Fim</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://www.yalcinkir.com/english/about-me</loc>
@@ -31,9 +33,11 @@
   </url>
   <url>
     <loc>https://www.yalcinkir.com/english/my-song</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://www.yalcinkir.com/english/my-videos</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://www.yalcinkir.com/english/photos</loc>
@@ -46,5 +50,6 @@
   </url>
   <url>
     <loc>https://www.yalcinkir.com/english/contact</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
 </urlset>
